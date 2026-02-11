@@ -1,0 +1,29 @@
+title: Green Tree Baking
+description: Delicious homemade recipes for cupcakes, muffins, pies, breads, cakes, and cookies
+url: ""
+baseurl: ""
+
+collections:
+  recipes:
+    output: true
+    permalink: /recipes/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "recipes"
+    values:
+      layout: "recipe"
+
+sass:
+  sass_dir: _sass
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor

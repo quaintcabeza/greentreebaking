@@ -1,0 +1,56 @@
+---
+layout: default
+---
+
+<header class="page-header">
+  <h1>{{ page.title }}</h1>
+  {% if page.description %}
+    <p class="page-description">{{ page.description }}</p>
+  {% endif %}
+</header>
+
+{% assign category_recipes = site.recipes | where: "category", page.category %}
+
+{% if category_recipes.size > 0 %}
+<div class="recipe-grid">
+  {% for recipe in category_recipes %}
+  <article class="recipe-card">
+    {% if recipe.image %}
+      <img src="{{ recipe.image | relative_url }}" alt="{{ recipe.title }}" class="card-image">
+    {% else %}
+      <div class="card-placeholder">
+        {% case recipe.category %}
+          {% when 'cupcakes' %}&#127849;
+          {% when 'muffins' %}&#129473;
+          {% when 'pies' %}&#129383;
+          {% when 'breads' %}&#127838;
+          {% when 'cakes' %}&#127874;
+          {% when 'cookies' %}&#127850;
+          {% else %}&#127856;
+        {% endcase %}
+      </div>
+    {% endif %}
+    <div class="card-content">
+      <h3 class="card-title">
+        <a href="{{ recipe.url | relative_url }}">{{ recipe.title }}</a>
+      </h3>
+      {% if recipe.excerpt %}
+        <p class="card-excerpt">{{ recipe.excerpt }}</p>
+      {% endif %}
+      <div class="card-meta">
+        {% if recipe.prep_time %}
+          <span class="meta-item">Prep: {{ recipe.prep_time }}</span>
+        {% endif %}
+        {% if recipe.cook_time %}
+          <span class="meta-item">Cook: {{ recipe.cook_time }}</span>
+        {% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<div class="no-recipes">
+  <p>No recipes found in this category yet. Check back soon!</p>
+</div>
+{% endif %}

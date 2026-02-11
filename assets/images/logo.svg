@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 100">
+  <!-- Cake base -->
+  <ellipse cx="40" cy="85" rx="32" ry="8" fill="#FFB6C1"/>
+  <rect x="8" y="70" width="64" height="15" fill="#FFB6C1"/>
+  <ellipse cx="40" cy="70" rx="32" ry="8" fill="#FFC0CB"/>
+
+  <!-- Cake frosting drips -->
+  <path d="M12 70 Q15 78 18 70" fill="#FFC0CB"/>
+  <path d="M25 70 Q28 82 31 70" fill="#FFC0CB"/>
+  <path d="M49 70 Q52 80 55 70" fill="#FFC0CB"/>
+  <path d="M62 70 Q65 76 68 70" fill="#FFC0CB"/>
+
+  <!-- Tree trunk -->
+  <rect x="35" y="35" width="10" height="35" fill="#8B4513"/>
+
+  <!-- Tree foliage layers -->
+  <polygon points="40,5 55,25 25,25" fill="#228B22"/>
+  <polygon points="40,15 58,35 22,35" fill="#2E8B2E"/>
+  <polygon points="40,25 60,45 20,45" fill="#228B22"/>
+
+  <!-- YUM text -->
+  <text x="40" y="62" font-family="Arial Black, sans-serif" font-size="12" font-weight="bold" fill="#FF69B4" text-anchor="middle">YUM</text>
+
+  <!-- Small decorations on cake -->
+  <circle cx="20" cy="75" r="2" fill="#FF69B4"/>
+  <circle cx="40" cy="73" r="2" fill="#98D8C8"/>
+  <circle cx="60" cy="75" r="2" fill="#FFE66D"/>
+</svg>

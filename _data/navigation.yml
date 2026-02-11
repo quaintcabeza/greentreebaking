@@ -1,0 +1,16 @@
+- name: Home
+  link: /
+- name: About
+  link: /about/
+- name: Cupcakes
+  link: /cupcakes/
+- name: Muffins
+  link: /muffins/
+- name: Pies
+  link: /pies/
+- name: Breads
+  link: /breads/
+- name: Cakes
+  link: /cakes/
+- name: Cookies
+  link: /cookies/

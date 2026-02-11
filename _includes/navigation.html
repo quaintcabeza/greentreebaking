@@ -1,0 +1,14 @@
+<nav class="main-nav">
+  <div class="container">
+    <ul class="nav-list">
+      {% for item in site.data.navigation %}
+        <li class="nav-item">
+          <a href="{{ item.link | relative_url }}"
+             class="nav-link {% if page.url == item.link %}active{% endif %}">
+            {{ item.name }}
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </div>
+</nav>

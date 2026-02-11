@@ -1,0 +1,84 @@
+---
+layout: default
+title: Home
+---
+
+<section class="hero">
+  <h1>Welcome to Green Tree Baking!</h1>
+  <p class="hero-text">Discover delicious homemade recipes for cupcakes, muffins, pies, breads, cakes, and cookies. Baking made simple and fun!</p>
+  <a href="/about/" class="btn btn-primary">Learn More About Us</a>
+</section>
+
+<section class="section-title">
+  <h2>Latest Recipes</h2>
+</section>
+
+{% assign latest_recipes = site.recipes | sort: "date" | reverse | limit: 3 %}
+<div class="recipe-grid">
+  {% for recipe in latest_recipes %}
+  <article class="recipe-card">
+    {% if recipe.image %}
+      <img src="{{ recipe.image | relative_url }}" alt="{{ recipe.title }}" class="card-image">
+    {% else %}
+      <div class="card-placeholder">
+        {% case recipe.category %}
+          {% when 'cupcakes' %}&#127849;
+          {% when 'muffins' %}&#129473;
+          {% when 'pies' %}&#129383;
+          {% when 'breads' %}&#127838;
+          {% when 'cakes' %}&#127874;
+          {% when 'cookies' %}&#127850;
+          {% else %}&#127856;
+        {% endcase %}
+      </div>
+    {% endif %}
+    <div class="card-content">
+      <h3 class="card-title">
+        <a href="{{ recipe.url | relative_url }}">{{ recipe.title }}</a>
+      </h3>
+      {% if recipe.excerpt %}
+        <p class="card-excerpt">{{ recipe.excerpt }}</p>
+      {% endif %}
+      <div class="card-meta">
+        {% if recipe.prep_time %}
+          <span class="meta-item">Prep: {{ recipe.prep_time }}</span>
+        {% endif %}
+        {% if recipe.cook_time %}
+          <span class="meta-item">Cook: {{ recipe.cook_time }}</span>
+        {% endif %}
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+
+<section class="section-title">
+  <h2>Browse by Category</h2>
+</section>
+
+<div class="categories-grid">
+  <a href="/cupcakes/" class="category-card">
+    <div class="category-icon">&#127849;</div>
+    <div class="category-name">Cupcakes</div>
+  </a>
+  <a href="/muffins/" class="category-card">
+    <div class="category-icon">&#129473;</div>
+    <div class="category-name">Muffins</div>
+  </a>
+  <a href="/pies/" class="category-card">
+    <div class="category-icon">&#129383;</div>
+    <div class="category-name">Pies</div>
+  </a>
+  <a href="/breads/" class="category-card">
+    <div class="category-icon">&#127838;</div>
+    <div class="category-name">Breads</div>
+  </a>
+  <a href="/cakes/" class="category-card">
+    <div class="category-icon">&#127874;</div>
+    <div class="category-name">Cakes</div>
+  </a>
+  <a href="/cookies/" class="category-card">
+    <div class="category-icon">&#127850;</div>
+    <div class="category-name">Cookies</div>
+  </a>
+</div>
