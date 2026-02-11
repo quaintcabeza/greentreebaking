@@ -4,6 +4,7 @@ title: "Lemon Drizzle Cake"
 category: cakes
 tags: [cakes, lemon, citrus, british, teatime]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/lemon-cake.svg
 prep_time: "15 minutes"
 cook_time: "45 minutes"
 servings: 10

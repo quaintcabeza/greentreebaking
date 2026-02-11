@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8E7"/>
+      <stop offset="100%" style="stop-color:#FFE4B5"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg1)"/>
+
+  <!-- Cupcake wrapper -->
+  <path d="M140 280 L160 180 L240 180 L260 280 Z" fill="#E8A87C"/>
+  <path d="M145 280 L163 185 L237 185 L255 280 Z" fill="#D4956A"/>
+  <!-- Wrapper lines -->
+  <line x1="155" y1="280" x2="168" y2="185" stroke="#C4854A" stroke-width="2"/>
+  <line x1="175" y1="280" x2="183" y2="185" stroke="#C4854A" stroke-width="2"/>
+  <line x1="195" y1="280" x2="198" y2="185" stroke="#C4854A" stroke-width="2"/>
+  <line x1="215" y1="280" x2="213" y2="185" stroke="#C4854A" stroke-width="2"/>
+  <line x1="235" y1="280" x2="228" y2="185" stroke="#C4854A" stroke-width="2"/>
+
+  <!-- Cake part -->
+  <ellipse cx="200" cy="180" rx="50" ry="15" fill="#F5DEB3"/>
+
+  <!-- Vanilla frosting swirl -->
+  <ellipse cx="200" cy="160" rx="55" ry="20" fill="#FFF8DC"/>
+  <ellipse cx="200" cy="140" rx="45" ry="18" fill="#FFFACD"/>
+  <ellipse cx="200" cy="122" rx="35" ry="15" fill="#FFF8DC"/>
+  <ellipse cx="200" cy="107" rx="25" ry="12" fill="#FFFACD"/>
+  <ellipse cx="200" cy="95" rx="15" ry="8" fill="#FFF8DC"/>
+  <circle cx="200" cy="85" r="8" fill="#FFFACD"/>
+
+  <!-- Cherry on top -->
+  <circle cx="200" cy="75" r="12" fill="#DC143C"/>
+  <ellipse cx="196" cy="72" rx="3" ry="2" fill="#FF6B6B" opacity="0.6"/>
+  <path d="M200 63 Q205 55 210 60" stroke="#228B22" stroke-width="2" fill="none"/>
+
+  <!-- Sprinkles -->
+  <ellipse cx="175" cy="130" rx="2" ry="5" fill="#FF69B4" transform="rotate(-20 175 130)"/>
+  <ellipse cx="225" cy="135" rx="2" ry="5" fill="#87CEEB" transform="rotate(25 225 135)"/>
+  <ellipse cx="190" cy="150" rx="2" ry="5" fill="#98FB98" transform="rotate(-10 190 150)"/>
+  <ellipse cx="215" cy="115" rx="2" ry="5" fill="#FFD700" transform="rotate(15 215 115)"/>
+  <ellipse cx="185" cy="115" rx="2" ry="5" fill="#DDA0DD" transform="rotate(-30 185 115)"/>
+</svg>

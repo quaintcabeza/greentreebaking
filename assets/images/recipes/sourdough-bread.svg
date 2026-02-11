@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg7" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5DC"/>
+      <stop offset="100%" style="stop-color:#E8DCC8"/>
+    </linearGradient>
+    <linearGradient id="crust" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513"/>
+      <stop offset="100%" style="stop-color:#A0522D"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg7)"/>
+
+  <!-- Cutting board -->
+  <rect x="50" y="200" width="300" height="20" rx="3" fill="#DEB887"/>
+  <rect x="50" y="200" width="300" height="15" rx="3" fill="#D2A45C"/>
+
+  <!-- Bread loaf -->
+  <ellipse cx="200" cy="200" rx="110" ry="30" fill="url(#crust)"/>
+  <ellipse cx="200" cy="140" rx="100" ry="65" fill="#CD853F"/>
+  <ellipse cx="200" cy="135" rx="95" ry="60" fill="#D2A45C"/>
+
+  <!-- Scoring marks -->
+  <path d="M130 120 Q150 140 130 160" stroke="#8B4513" stroke-width="4" fill="none"/>
+  <path d="M165 105 Q185 135 165 165" stroke="#8B4513" stroke-width="4" fill="none"/>
+  <path d="M200 100 Q220 135 200 170" stroke="#8B4513" stroke-width="4" fill="none"/>
+  <path d="M235 105 Q255 135 235 165" stroke="#8B4513" stroke-width="4" fill="none"/>
+  <path d="M270 120 Q290 140 270 160" stroke="#8B4513" stroke-width="4" fill="none"/>
+
+  <!-- Flour dusting -->
+  <circle cx="150" cy="130" r="3" fill="#FFFAF0" opacity="0.7"/>
+  <circle cx="180" cy="110" r="4" fill="#FFFAF0" opacity="0.7"/>
+  <circle cx="220" cy="115" r="3" fill="#FFFAF0" opacity="0.7"/>
+  <circle cx="250" cy="125" r="4" fill="#FFFAF0" opacity="0.7"/>
+  <circle cx="200" cy="145" r="3" fill="#FFFAF0" opacity="0.7"/>
+  <circle cx="170" cy="150" r="2" fill="#FFFAF0" opacity="0.7"/>
+  <circle cx="230" cy="155" r="2" fill="#FFFAF0" opacity="0.7"/>
+
+  <!-- Wheat stalk decoration -->
+  <path d="M320 250 L340 150" stroke="#DAA520" stroke-width="2"/>
+  <ellipse cx="340" cy="150" rx="5" ry="12" fill="#DAA520"/>
+  <ellipse cx="335" cy="165" rx="5" ry="10" fill="#DAA520" transform="rotate(-20 335 165)"/>
+  <ellipse cx="345" cy="165" rx="5" ry="10" fill="#DAA520" transform="rotate(20 345 165)"/>
+  <ellipse cx="333" cy="180" rx="4" ry="9" fill="#DAA520" transform="rotate(-25 333 180)"/>
+  <ellipse cx="347" cy="180" rx="4" ry="9" fill="#DAA520" transform="rotate(25 347 180)"/>
+</svg>

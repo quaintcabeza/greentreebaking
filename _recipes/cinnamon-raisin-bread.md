@@ -4,6 +4,7 @@ title: "Cinnamon Raisin Bread"
 category: breads
 tags: [breads, cinnamon, raisins, sweet, breakfast]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/cinnamon-bread.svg
 prep_time: "30 minutes"
 cook_time: "35 minutes"
 servings: 1 loaf

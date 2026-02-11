@@ -4,6 +4,7 @@ title: "Oatmeal Raisin Cookies"
 category: cookies
 tags: [cookies, oatmeal, raisins, cinnamon, homestyle]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/oatmeal-cookies.svg
 prep_time: "15 minutes"
 cook_time: "12 minutes"
 servings: 36 cookies

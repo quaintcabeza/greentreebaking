@@ -4,6 +4,7 @@ title: "Classic Apple Pie"
 category: pies
 tags: [pies, apple, fall, classic, thanksgiving]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/apple-pie.svg
 prep_time: "45 minutes"
 cook_time: "55 minutes"
 servings: 8

@@ -4,6 +4,7 @@ title: "Blueberry Muffins"
 category: muffins
 tags: [muffins, blueberry, breakfast, fruit]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/blueberry-muffins.svg
 prep_time: "10 minutes"
 cook_time: "25 minutes"
 servings: 12

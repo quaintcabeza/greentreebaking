@@ -4,6 +4,7 @@ title: "Classic Vanilla Cupcakes"
 category: cupcakes
 tags: [cupcakes, vanilla, beginner, birthday]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/vanilla-cupcakes.svg
 prep_time: "15 minutes"
 cook_time: "20 minutes"
 servings: 12

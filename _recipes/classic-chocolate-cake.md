@@ -4,6 +4,7 @@ title: "Classic Chocolate Cake"
 category: cakes
 tags: [cakes, chocolate, birthday, celebration]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/chocolate-cake.svg
 prep_time: "25 minutes"
 cook_time: "35 minutes"
 servings: 12

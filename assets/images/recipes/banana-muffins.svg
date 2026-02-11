@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8DC"/>
+      <stop offset="100%" style="stop-color:#F5DEB3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg4)"/>
+
+  <!-- Muffin wrapper -->
+  <path d="M130 280 L155 170 L245 170 L270 280 Z" fill="#DAA520"/>
+  <path d="M135 280 L158 175 L242 175 L265 280 Z" fill="#F4A460"/>
+  <!-- Wrapper lines -->
+  <line x1="150" y1="280" x2="165" y2="175" stroke="#CD853F" stroke-width="2"/>
+  <line x1="175" y1="280" x2="183" y2="175" stroke="#CD853F" stroke-width="2"/>
+  <line x1="200" y1="280" x2="200" y2="175" stroke="#CD853F" stroke-width="2"/>
+  <line x1="225" y1="280" x2="217" y2="175" stroke="#CD853F" stroke-width="2"/>
+  <line x1="250" y1="280" x2="235" y2="175" stroke="#CD853F" stroke-width="2"/>
+
+  <!-- Muffin dome -->
+  <ellipse cx="200" cy="170" rx="55" ry="15" fill="#D2B48C"/>
+  <ellipse cx="200" cy="130" rx="65" ry="45" fill="#DEB887"/>
+  <ellipse cx="200" cy="120" rx="60" ry="40" fill="#E8D4A8"/>
+
+  <!-- Golden top -->
+  <ellipse cx="200" cy="95" rx="50" ry="25" fill="#D2A45C"/>
+
+  <!-- Walnuts -->
+  <ellipse cx="180" cy="100" rx="12" ry="8" fill="#8B7355"/>
+  <path d="M172 100 Q180 95 188 100" stroke="#6B5344" stroke-width="1" fill="none"/>
+
+  <ellipse cx="220" cy="105" rx="10" ry="7" fill="#8B7355"/>
+  <path d="M213 105 Q220 100 227 105" stroke="#6B5344" stroke-width="1" fill="none"/>
+
+  <ellipse cx="200" cy="85" rx="11" ry="7" fill="#8B7355"/>
+  <path d="M192 85 Q200 80 208 85" stroke="#6B5344" stroke-width="1" fill="none"/>
+
+  <!-- Banana slice decoration -->
+  <ellipse cx="195" cy="115" rx="8" ry="12" fill="#FFE135"/>
+  <ellipse cx="195" cy="115" rx="3" ry="5" fill="#FFFACD"/>
+</svg>

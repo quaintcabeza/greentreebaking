@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg11" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF8E7"/>
+      <stop offset="100%" style="stop-color:#F5E6D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg11)"/>
+
+  <!-- Back cookie -->
+  <ellipse cx="150" cy="160" rx="60" ry="55" fill="#D2A45C"/>
+  <ellipse cx="150" cy="155" rx="58" ry="52" fill="#DEB887"/>
+  <!-- Chocolate chips -->
+  <ellipse cx="130" cy="145" rx="8" ry="6" fill="#3D2314"/>
+  <ellipse cx="160" cy="135" rx="7" ry="5" fill="#3D2314"/>
+  <ellipse cx="145" cy="165" rx="8" ry="6" fill="#3D2314"/>
+  <ellipse cx="170" cy="160" rx="6" ry="5" fill="#3D2314"/>
+  <ellipse cx="135" cy="175" rx="7" ry="5" fill="#3D2314"/>
+
+  <!-- Middle cookie -->
+  <ellipse cx="250" cy="170" rx="62" ry="57" fill="#D2A45C"/>
+  <ellipse cx="250" cy="165" rx="60" ry="54" fill="#DEB887"/>
+  <ellipse cx="250" cy="160" rx="55" ry="50" fill="#E8D4A8"/>
+  <!-- Chocolate chips -->
+  <ellipse cx="230" cy="150" rx="9" ry="7" fill="#3D2314"/>
+  <ellipse cx="265" cy="145" rx="8" ry="6" fill="#3D2314"/>
+  <ellipse cx="245" cy="175" rx="9" ry="7" fill="#3D2314"/>
+  <ellipse cx="270" cy="170" rx="7" ry="5" fill="#3D2314"/>
+  <ellipse cx="235" cy="190" rx="8" ry="6" fill="#3D2314"/>
+  <ellipse cx="260" cy="185" rx="6" ry="5" fill="#3D2314"/>
+
+  <!-- Front cookie (larger, more prominent) -->
+  <ellipse cx="200" cy="210" rx="75" ry="68" fill="#C4954A"/>
+  <ellipse cx="200" cy="205" rx="72" ry="65" fill="#D2A45C"/>
+  <ellipse cx="200" cy="200" rx="68" ry="60" fill="#DEB887"/>
+  <ellipse cx="200" cy="195" rx="62" ry="55" fill="#E8D4A8"/>
+  <!-- Chocolate chips -->
+  <ellipse cx="170" cy="185" rx="12" ry="9" fill="#3D2314"/>
+  <ellipse cx="210" cy="175" rx="10" ry="8" fill="#3D2314"/>
+  <ellipse cx="240" cy="190" rx="11" ry="8" fill="#3D2314"/>
+  <ellipse cx="185" cy="210" rx="12" ry="9" fill="#3D2314"/>
+  <ellipse cx="220" cy="215" rx="10" ry="8" fill="#3D2314"/>
+  <ellipse cx="195" cy="235" rx="9" ry="7" fill="#3D2314"/>
+  <ellipse cx="160" cy="220" rx="8" ry="6" fill="#3D2314"/>
+  <ellipse cx="235" cy="230" rx="8" ry="6" fill="#3D2314"/>
+
+  <!-- Golden brown spots -->
+  <circle cx="175" cy="195" r="8" fill="#C4954A" opacity="0.5"/>
+  <circle cx="225" cy="200" r="10" fill="#C4954A" opacity="0.5"/>
+  <circle cx="200" cy="220" r="7" fill="#C4954A" opacity="0.5"/>
+</svg>

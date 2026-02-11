@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg12" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5F5DC"/>
+      <stop offset="100%" style="stop-color:#E8DCC8"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg12)"/>
+
+  <!-- Back cookie -->
+  <ellipse cx="145" cy="155" rx="58" ry="52" fill="#B8956C"/>
+  <ellipse cx="145" cy="150" rx="55" ry="48" fill="#C9A67A"/>
+  <!-- Oat texture -->
+  <ellipse cx="125" cy="140" rx="6" ry="2" fill="#A0856C" transform="rotate(-20 125 140)"/>
+  <ellipse cx="150" cy="135" rx="5" ry="2" fill="#A0856C" transform="rotate(15 150 135)"/>
+  <ellipse cx="165" cy="150" rx="6" ry="2" fill="#A0856C" transform="rotate(-10 165 150)"/>
+  <ellipse cx="140" cy="160" rx="5" ry="2" fill="#A0856C" transform="rotate(25 140 160)"/>
+  <!-- Raisins -->
+  <ellipse cx="130" cy="150" rx="5" ry="4" fill="#4A3728"/>
+  <ellipse cx="155" cy="145" rx="4" ry="3" fill="#4A3728"/>
+  <ellipse cx="145" cy="165" rx="5" ry="4" fill="#4A3728"/>
+
+  <!-- Middle cookie -->
+  <ellipse cx="255" cy="165" rx="60" ry="54" fill="#B8956C"/>
+  <ellipse cx="255" cy="160" rx="57" ry="50" fill="#C9A67A"/>
+  <ellipse cx="255" cy="155" rx="52" ry="45" fill="#D4B08C"/>
+  <!-- Oat texture -->
+  <ellipse cx="235" cy="145" rx="7" ry="2" fill="#A0856C" transform="rotate(10 235 145)"/>
+  <ellipse cx="260" cy="140" rx="6" ry="2" fill="#A0856C" transform="rotate(-15 260 140)"/>
+  <ellipse cx="275" cy="155" rx="7" ry="2" fill="#A0856C" transform="rotate(20 275 155)"/>
+  <ellipse cx="250" cy="165" rx="6" ry="2" fill="#A0856C" transform="rotate(-25 250 165)"/>
+  <!-- Raisins -->
+  <ellipse cx="240" cy="150" rx="6" ry="4" fill="#4A3728"/>
+  <ellipse cx="270" cy="145" rx="5" ry="4" fill="#4A3728"/>
+  <ellipse cx="255" cy="170" rx="6" ry="4" fill="#4A3728"/>
+  <ellipse cx="265" cy="160" rx="4" ry="3" fill="#4A3728"/>
+
+  <!-- Front cookie -->
+  <ellipse cx="200" cy="210" rx="72" ry="65" fill="#A68058"/>
+  <ellipse cx="200" cy="205" rx="68" ry="60" fill="#B8956C"/>
+  <ellipse cx="200" cy="200" rx="64" ry="55" fill="#C9A67A"/>
+  <ellipse cx="200" cy="195" rx="58" ry="50" fill="#D4B08C"/>
+
+  <!-- Oat flake texture -->
+  <ellipse cx="170" cy="185" rx="8" ry="3" fill="#A0856C" transform="rotate(-15 170 185)"/>
+  <ellipse cx="200" cy="178" rx="9" ry="3" fill="#A0856C" transform="rotate(10 200 178)"/>
+  <ellipse cx="230" cy="185" rx="8" ry="3" fill="#A0856C" transform="rotate(-20 230 185)"/>
+  <ellipse cx="180" cy="200" rx="7" ry="2" fill="#A0856C" transform="rotate(25 180 200)"/>
+  <ellipse cx="220" cy="195" rx="8" ry="3" fill="#A0856C" transform="rotate(-10 220 195)"/>
+  <ellipse cx="195" cy="215" rx="9" ry="3" fill="#A0856C" transform="rotate(15 195 215)"/>
+  <ellipse cx="160" cy="210" rx="6" ry="2" fill="#A0856C" transform="rotate(-30 160 210)"/>
+  <ellipse cx="240" cy="205" rx="7" ry="2" fill="#A0856C" transform="rotate(20 240 205)"/>
+
+  <!-- Raisins -->
+  <ellipse cx="175" cy="190" rx="7" ry="5" fill="#4A3728"/>
+  <ellipse cx="210" cy="185" rx="6" ry="5" fill="#4A3728"/>
+  <ellipse cx="235" cy="195" rx="7" ry="5" fill="#4A3728"/>
+  <ellipse cx="185" cy="210" rx="6" ry="5" fill="#4A3728"/>
+  <ellipse cx="220" cy="215" rx="7" ry="5" fill="#4A3728"/>
+  <ellipse cx="200" cy="230" rx="6" ry="4" fill="#4A3728"/>
+  <ellipse cx="165" cy="225" rx="5" ry="4" fill="#4A3728"/>
+</svg>

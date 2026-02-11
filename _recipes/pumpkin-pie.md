@@ -4,6 +4,7 @@ title: "Pumpkin Pie"
 category: pies
 tags: [pies, pumpkin, fall, thanksgiving, spice]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/pumpkin-pie.svg
 prep_time: "20 minutes"
 cook_time: "50 minutes"
 servings: 8

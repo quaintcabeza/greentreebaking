@@ -4,6 +4,7 @@ title: "Sourdough Bread"
 category: breads
 tags: [breads, sourdough, artisan, crusty]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/sourdough-bread.svg
 prep_time: "30 minutes"
 cook_time: "45 minutes"
 servings: 1 loaf

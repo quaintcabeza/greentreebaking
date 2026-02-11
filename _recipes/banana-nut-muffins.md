@@ -4,6 +4,7 @@ title: "Banana Nut Muffins"
 category: muffins
 tags: [muffins, banana, walnuts, breakfast]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/banana-muffins.svg
 prep_time: "15 minutes"
 cook_time: "20 minutes"
 servings: 12

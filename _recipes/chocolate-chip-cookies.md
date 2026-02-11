@@ -4,6 +4,7 @@ title: "Chocolate Chip Cookies"
 category: cookies
 tags: [cookies, chocolate, classic, chewy]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/chocolate-chip-cookies.svg
 prep_time: "15 minutes"
 cook_time: "12 minutes"
 servings: 24 cookies

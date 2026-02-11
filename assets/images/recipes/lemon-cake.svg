@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg10" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFACD"/>
+      <stop offset="100%" style="stop-color:#FFF8DC"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg10)"/>
+
+  <!-- Plate -->
+  <ellipse cx="200" cy="260" rx="130" ry="25" fill="#E8E8E8"/>
+  <ellipse cx="200" cy="255" rx="125" ry="22" fill="#FFFFFF"/>
+
+  <!-- Loaf cake -->
+  <rect x="100" y="140" width="200" height="115" rx="5" fill="#F4D03F"/>
+  <ellipse cx="200" cy="255" rx="100" ry="15" fill="#E8C32E"/>
+
+  <!-- Cake top -->
+  <rect x="100" y="135" width="200" height="20" rx="5" fill="#F7DC6F"/>
+  <ellipse cx="200" cy="135" rx="100" ry="15" fill="#F9E79F"/>
+
+  <!-- White glaze dripping -->
+  <ellipse cx="200" cy="130" rx="95" ry="12" fill="#FFFFFF"/>
+  <path d="M110 135 Q105 160 110 180" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M145 132 Q140 175 145 200" stroke="#FFFFFF" stroke-width="15" fill="none" stroke-linecap="round"/>
+  <path d="M180 130 Q175 155 180 175" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M220 130 Q225 165 220 190" stroke="#FFFFFF" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M255 132 Q260 170 255 195" stroke="#FFFFFF" stroke-width="12" fill="none" stroke-linecap="round"/>
+  <path d="M290 135 Q295 155 290 175" stroke="#FFFFFF" stroke-width="10" fill="none" stroke-linecap="round"/>
+
+  <!-- Lemon slices on top -->
+  <circle cx="160" cy="125" r="20" fill="#FFF44F"/>
+  <circle cx="160" cy="125" r="15" fill="#FFEF00"/>
+  <path d="M160 110 L160 140 M145 125 L175 125 M148 113 L172 137 M172 113 L148 137" stroke="#FFF8DC" stroke-width="2"/>
+  <circle cx="160" cy="125" r="5" fill="#FFFACD"/>
+
+  <circle cx="240" cy="125" r="20" fill="#FFF44F"/>
+  <circle cx="240" cy="125" r="15" fill="#FFEF00"/>
+  <path d="M240 110 L240 140 M225 125 L255 125 M228 113 L252 137 M252 113 L228 137" stroke="#FFF8DC" stroke-width="2"/>
+  <circle cx="240" cy="125" r="5" fill="#FFFACD"/>
+
+  <!-- Lemon zest sprinkle -->
+  <ellipse cx="200" cy="120" rx="3" ry="1" fill="#F4D03F" transform="rotate(30 200 120)"/>
+  <ellipse cx="185" cy="125" rx="2" ry="1" fill="#F4D03F" transform="rotate(-20 185 125)"/>
+  <ellipse cx="215" cy="122" rx="2" ry="1" fill="#F4D03F" transform="rotate(45 215 122)"/>
+</svg>

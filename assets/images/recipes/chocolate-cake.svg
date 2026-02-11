@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg9" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3D2314"/>
+      <stop offset="100%" style="stop-color:#2C1810"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg9)"/>
+
+  <!-- Cake plate -->
+  <ellipse cx="200" cy="260" rx="140" ry="25" fill="#E8E8E8"/>
+  <ellipse cx="200" cy="255" rx="135" ry="22" fill="#FFFFFF"/>
+
+  <!-- Bottom cake layer -->
+  <rect x="80" y="180" width="240" height="75" fill="#4A2C17"/>
+  <ellipse cx="200" cy="255" rx="120" ry="20" fill="#3D2314"/>
+  <ellipse cx="200" cy="180" rx="120" ry="20" fill="#5D3A1A"/>
+
+  <!-- Frosting layer -->
+  <rect x="80" y="175" width="240" height="10" fill="#6B4423"/>
+
+  <!-- Top cake layer -->
+  <rect x="85" y="110" width="230" height="70" fill="#4A2C17"/>
+  <ellipse cx="200" cy="180" rx="115" ry="18" fill="#3D2314"/>
+  <ellipse cx="200" cy="110" rx="115" ry="20" fill="#5D3A1A"/>
+
+  <!-- Top frosting -->
+  <ellipse cx="200" cy="105" rx="110" ry="18" fill="#6B4423"/>
+  <ellipse cx="200" cy="100" rx="100" ry="15" fill="#7B5427"/>
+
+  <!-- Chocolate drips -->
+  <path d="M100 105 Q95 130 100 150" stroke="#3D2314" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M140 100 Q135 140 140 165" stroke="#3D2314" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M180 98 Q175 125 180 145" stroke="#3D2314" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M220 98 Q225 130 220 155" stroke="#3D2314" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M260 100 Q265 135 260 160" stroke="#3D2314" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <path d="M300 105 Q305 125 300 145" stroke="#3D2314" stroke-width="7" fill="none" stroke-linecap="round"/>
+
+  <!-- Cherry on top -->
+  <circle cx="200" cy="85" r="15" fill="#DC143C"/>
+  <ellipse cx="195" cy="80" rx="4" ry="3" fill="#FF6B6B" opacity="0.5"/>
+  <path d="M200 70 L205 55 Q210 58 207 65" fill="#228B22"/>
+  <path d="M200 70 L200 75" stroke="#8B4513" stroke-width="3"/>
+
+  <!-- Chocolate shavings -->
+  <rect x="170" cy="95" width="15" height="4" rx="2" fill="#2C1810" transform="rotate(-15 177 97)"/>
+  <rect x="210" cy="92" width="12" height="3" rx="1" fill="#2C1810" transform="rotate(20 216 93)"/>
+  <rect x="185" cy="100" width="10" height="3" rx="1" fill="#2C1810" transform="rotate(-30 190 101)"/>
+</svg>

@@ -4,6 +4,7 @@ title: "Chocolate Fudge Cupcakes"
 category: cupcakes
 tags: [cupcakes, chocolate, fudge, decadent]
 video_url: "https://www.youtube.com/embed/dQw4w9WgXcQ"
+image: /assets/images/recipes/chocolate-cupcakes.svg
 prep_time: "20 minutes"
 cook_time: "22 minutes"
 servings: 12

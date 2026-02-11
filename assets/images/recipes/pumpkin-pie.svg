@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFF5EE"/>
+      <stop offset="100%" style="stop-color:#FFE4C4"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg6)"/>
+
+  <!-- Pie dish -->
+  <ellipse cx="200" cy="230" rx="130" ry="30" fill="#8B4513"/>
+  <ellipse cx="200" cy="225" rx="125" ry="27" fill="#A0522D"/>
+
+  <!-- Crust edge with crimping -->
+  <ellipse cx="200" cy="180" rx="120" ry="50" fill="#DEB887"/>
+  <!-- Crimped edge -->
+  <path d="M80 180 Q90 170 100 180 Q110 190 120 180 Q130 170 140 180 Q150 190 160 180 Q170 170 180 180 Q190 190 200 180 Q210 170 220 180 Q230 190 240 180 Q250 170 260 180 Q270 190 280 180 Q290 170 300 180 Q310 190 320 180" stroke="#CD853F" stroke-width="4" fill="none"/>
+
+  <!-- Pumpkin filling -->
+  <ellipse cx="200" cy="165" rx="105" ry="40" fill="#E67E22"/>
+  <ellipse cx="200" cy="160" rx="100" ry="35" fill="#F39C12"/>
+
+  <!-- Filling texture -->
+  <ellipse cx="170" cy="155" rx="20" ry="10" fill="#E67E22" opacity="0.5"/>
+  <ellipse cx="230" cy="160" rx="25" ry="12" fill="#E67E22" opacity="0.5"/>
+
+  <!-- Whipped cream dollops -->
+  <circle cx="160" cy="145" r="18" fill="#FFFAF0"/>
+  <circle cx="155" cy="140" r="12" fill="#FFFFFF"/>
+  <circle cx="165" cy="138" r="8" fill="#FFFAF0"/>
+
+  <circle cx="200" cy="140" r="20" fill="#FFFAF0"/>
+  <circle cx="195" cy="135" r="14" fill="#FFFFFF"/>
+  <circle cx="205" cy="132" r="10" fill="#FFFAF0"/>
+
+  <circle cx="240" cy="145" r="18" fill="#FFFAF0"/>
+  <circle cx="235" cy="140" r="12" fill="#FFFFFF"/>
+  <circle cx="245" cy="138" r="8" fill="#FFFAF0"/>
+
+  <!-- Cinnamon sprinkle -->
+  <circle cx="200" cy="130" r="2" fill="#8B4513"/>
+  <circle cx="195" cy="138" r="1.5" fill="#8B4513"/>
+  <circle cx="205" cy="135" r="1.5" fill="#8B4513"/>
+  <circle cx="160" cy="140" r="1.5" fill="#8B4513"/>
+  <circle cx="240" cy="140" r="1.5" fill="#8B4513"/>
+</svg>
