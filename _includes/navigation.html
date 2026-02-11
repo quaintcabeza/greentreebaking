@@ -1,14 +1,25 @@
 <nav class="main-nav">
   <div class="container">
-    <ul class="nav-list">
-      {% for item in site.data.navigation %}
-        <li class="nav-item">
-          <a href="{{ item.link | relative_url }}"
-             class="nav-link {% if page.url == item.link %}active{% endif %}">
-            {{ item.name }}
-          </a>
-        </li>
-      {% endfor %}
-    </ul>
+    <div class="nav-wrapper">
+      <ul class="nav-list">
+        {% for item in site.data.navigation %}
+          <li class="nav-item">
+            <a href="{{ item.link | relative_url }}"
+               class="nav-link {% if page.url == item.link %}active{% endif %}">
+              {{ item.name }}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+      <div class="nav-search">
+        <span class="search-icon">&#128269;</span>
+        <input type="text"
+               class="search-input"
+               id="search-input"
+               placeholder="Search recipes..."
+               autocomplete="off">
+        <div class="search-results" id="search-results"></div>
+      </div>
+    </div>
   </div>
 </nav>
